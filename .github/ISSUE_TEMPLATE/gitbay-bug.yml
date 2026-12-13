@@ -1,0 +1,31 @@
+name: gitbay bug
+description: Something in gitbay doesn't work as it should.
+labels: [gitbay, bug]
+body:
+  - type: input
+    id: app-version
+    attributes:
+      label: gitbay version
+      description: Shown in the App Store under Version History, or in the app's settings.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Device and OS version
+      placeholder: "iPhone 15, iOS 26.1"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: Steps to make it happen.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened instead
+    validations:
+      required: true
