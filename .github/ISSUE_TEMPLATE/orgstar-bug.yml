@@ -1,0 +1,46 @@
+name: orgstar bug
+description: Something in orgstar doesn't work as it should.
+labels: [orgstar, bug]
+body:
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which version
+      options:
+        - iPhone or iPad (App Store)
+        - Mac App Store
+        - Mac download (Homebrew or DMG)
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: orgstar version
+      description: Settings ▸ About orgstar on iPhone and iPad; orgstar ▸ About orgstar on the Mac.
+      placeholder: "2.0.6"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Device and OS version
+      placeholder: "iPhone 15, iOS 26.1"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: Steps to make it happen. A small .org snippet that shows the problem helps most.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened instead
+    validations:
+      required: true
+  - type: textarea
+    id: emacs
+    attributes:
+      label: What Emacs does with the same file (optional)
